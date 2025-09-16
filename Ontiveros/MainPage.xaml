@@ -6,7 +6,7 @@
     <ScrollView>
         <ScrollView>
             <VerticalStackLayout Spacing="10" Padding="20">
-                <Button Text="1. Simple Login Form" Clicked="OnLoginFormClicked"/>
+                <Button Text="1. Simple Login Form" Clicked="OnLoginFormClicked" />
                 <Button Text="2. Registration Form" Clicked="OnRegistrationFormClicked"/>
                 <Button Text="3. Basic Calculator" Clicked="OnCalculatorClicked"/>
                 <Button Text="4. Temperature Converter" Clicked="OnTempConverterClicked"/>

@@ -8,10 +8,15 @@
         <Label Text="Simple Timer"
            FontSize="28"
            FontAttributes="Bold"
-           HorizontalOptions="Center" />
+           HorizontalOptions="Center" 
+         TextColor="White"
+               />
+               
+        
 
         <Entry x:Name="secondsEntry"
            Placeholder="Enter seconds"
+            TextColor="White"
            Keyboard="Numeric"
            WidthRequest="200" />
 
@@ -23,6 +28,7 @@
         <Label x:Name="timerLabel"
            Text="00:00"
            FontSize="36"
+            TextColor="White"
            FontAttributes="Bold"
            HorizontalOptions="Center" />
 
