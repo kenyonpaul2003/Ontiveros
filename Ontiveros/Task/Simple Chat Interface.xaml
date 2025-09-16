@@ -19,7 +19,7 @@
                        BackgroundColor="{Binding BubbleColor}"
                        HorizontalOptions="{Binding Alignment}">
                         <Label Text="{Binding Text}"
-                           TextColor="White"
+                           TextColor="Black"
                            FontSize="16"/>
                     </Frame>
                 </DataTemplate>
@@ -31,13 +31,13 @@
             <Entry x:Name="messageEntry"
                Placeholder="Type a message..."
                FontSize="16"
-               BackgroundColor="White"
+               BackgroundColor="Black"
                HeightRequest="45"/>
 
             <Button Text="Send"
                 Grid.Column="1"
                 Clicked="OnSendClicked"
-                BackgroundColor="#007ACC"
+                BackgroundColor="Black"
                 TextColor="White"
                 CornerRadius="8"
                 HeightRequest="45"/>

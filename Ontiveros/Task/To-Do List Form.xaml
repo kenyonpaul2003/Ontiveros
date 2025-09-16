@@ -16,7 +16,7 @@
                FontSize="16"/>
             <Button Text="Add"
                 Clicked="OnAddTaskClicked"
-                BackgroundColor="#007ACC"
+                BackgroundColor="Black"
                 TextColor="White"
                 Grid.Column="1"/>
         </Grid>

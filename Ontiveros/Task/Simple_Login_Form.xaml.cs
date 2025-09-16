@@ -13,7 +13,7 @@ public partial class Simple_Login_Form : ContentPage
 
     if (string.IsNullOrEmpty(user) || string.IsNullOrEmpty(pass))
     {
-      resultLabel.Text = "⚠️ Please enter both username and password.";
+      resultLabel.Text = "Please enter both username and password.";
       resultLabel.TextColor = Colors.OrangeRed;
       return;
     }
@@ -21,12 +21,12 @@ public partial class Simple_Login_Form : ContentPage
     // Dummy credentials
     if (user == "admin" && pass == "1234")
     {
-      resultLabel.Text = "✅ Login Successful!";
+      resultLabel.Text = "Login Successful!";
       resultLabel.TextColor = Colors.LimeGreen;
     }
     else
     {
-      resultLabel.Text = "❌ Invalid username or password.";
+      resultLabel.Text = "Invalid username or password.";
       resultLabel.TextColor = Colors.OrangeRed;
     }
   }

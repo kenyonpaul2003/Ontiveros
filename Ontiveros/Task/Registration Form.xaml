@@ -40,7 +40,7 @@
 
             <Button Text="Register"
                 Clicked="OnRegisterClicked"
-                BackgroundColor="#007ACC"
+                BackgroundColor="Black"
                 TextColor="White"/>
 
             <!-- Feedback Label -->

@@ -25,7 +25,7 @@ namespace Ontiveros
         => await Navigation.PushAsync(new Contact_Form());
 
     private async void OnTodoListClicked(object sender, EventArgs e)
-        => await Navigation.PushAsync(new());
+        => await Navigation.PushAsync(new To_Do_List_Form());
 
     private async void OnQuizClicked(object sender, EventArgs e)
         => await Navigation.PushAsync(new Simple_Quiz_Form());
