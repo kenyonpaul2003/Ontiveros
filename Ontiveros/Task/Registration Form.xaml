@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Registration_Form"
+             Title="Registration_Form">
+    <ScrollView>
+    <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+            <Label Text="Registration Form"
+               FontSize="34"
+               HorizontalOptions="Center"
+               TextColor="White"/>
+
+            <Entry x:Name="nameEntry"
+               Placeholder="Full Name"
+               PlaceholderColor="Gray"
+               TextColor="Black"
+               BackgroundColor="White"/>
+
+            <Entry x:Name="emailEntry"
+               Placeholder="Email"
+               Keyboard="Email"
+               TextColor="Black"
+               PlaceholderColor="Gray"
+               BackgroundColor="White"/>
+
+            <Entry x:Name="passwordEntry"
+               Placeholder="Password"
+               PlaceholderColor="Gray"
+               TextColor="Black"
+               IsPassword="True"
+               BackgroundColor="White"/>
+
+            <Entry x:Name="confirmPasswordEntry"
+               Placeholder="Confirm Password"
+               PlaceholderColor="Gray"
+               TextColor="Black"
+               IsPassword="True"
+               BackgroundColor="White"/>
+
+            <Button Text="Register"
+                Clicked="OnRegisterClicked"
+                BackgroundColor="#007ACC"
+                TextColor="White"/>
+
+            <!-- Feedback Label -->
+            <Label x:Name="resultLabel"
+               Text=""
+               FontSize="16"
+               HorizontalOptions="Center"
+               TextColor="White"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

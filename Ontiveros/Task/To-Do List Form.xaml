@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.To_Do_List_Form"
+             Title="To_Do_List_Form">
+    <VerticalStackLayout Spacing="15">
+
+        <Label Text="My To-Do List"
+           FontSize="28"
+           FontAttributes="Bold"
+           HorizontalOptions="Center" />
+
+        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+            <Entry x:Name="taskEntry"
+               Placeholder="Enter new task"
+               FontSize="16"/>
+            <Button Text="Add"
+                Clicked="OnAddTaskClicked"
+                BackgroundColor="#007ACC"
+                TextColor="White"
+                Grid.Column="1"/>
+        </Grid>
+
+        <CollectionView x:Name="tasksCollection"
+                    SelectionMode="None">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnDefinitions="*,Auto" Padding="5">
+                        <Label Text="{Binding Text}"
+                           FontSize="16"
+                           TextDecorations="{Binding IsCompleted, Converter={StaticResource BoolToStrikeConverter}}"/>
+                        <Button Text="✔"
+                            BackgroundColor="Green"
+                            TextColor="White"
+                            Clicked="OnCompleteTaskClicked"
+                            CommandParameter="{Binding .}"
+                            Grid.Column="1"/>
+                        <Button Text="❌"
+                            BackgroundColor="Red"
+                            TextColor="White"
+                            Clicked="OnDeleteTaskClicked"
+                            CommandParameter="{Binding .}"
+                            Grid.Column="2"/>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

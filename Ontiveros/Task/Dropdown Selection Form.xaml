@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Dropdown_Selection_Form"
+             Title="Dropdown_Selection_Form">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Select your favorite fruit:"
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        <!-- Dropdown (Picker) -->
+        <Picker x:Name="fruitPicker"
+             Title="Choose a fruit">
+            <Picker.Items>
+                <x:String>Apple</x:String>
+                <x:String>Banana</x:String>
+                <x:String>Orange</x:String>
+                <x:String>Mango</x:String>
+                <x:String>Grapes</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <!-- Confirm Button -->
+        <Button Text="Confirm Selection"
+             Clicked="OnConfirmClicked" />
+
+        <!-- Result -->
+        <Label x:Name="resultLabel"
+            FontSize="18"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

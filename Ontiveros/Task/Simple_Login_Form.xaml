@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Simple_Login_Form"
+             Title="Simple_Login_Form">
+    <VerticalStackLayout Padding="30" Spacing="15">
+
+        <Label
+        FontAttributes="Bold"
+        FontSize="40"
+        HorizontalOptions="Center"
+        Text="Login Form"
+        TextColor="White" />
+
+        <Entry 
+        x:Name="username"
+        Placeholder="Username"
+        TextColor="Black"
+        BackgroundColor="White"
+        />
+
+        <Entry
+        x:Name="password"
+        Placeholder="Password"
+        TextColor="Black"
+        IsPassword="True"
+        BackgroundColor="White"
+        />
+
+        <Button 
+        Clicked="OnLoginClicked" 
+        Text="Login" 
+        FontAttributes="Bold"
+        FontSize="20"
+        BackgroundColor="#007ACC"
+        TextColor="White"
+        />
+
+        <!-- Feedback message -->
+        <Label x:Name="resultLabel"
+           FontSize="16"
+           HorizontalOptions="Center"
+           TextColor="White"/>
+    </VerticalStackLayout>
+</ContentPage>

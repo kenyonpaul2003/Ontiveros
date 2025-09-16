@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Simple_Quiz_Form"
+             Title="Simple_Quiz_Form">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Simple Quiz"
+           FontSize="28"
+           FontAttributes="Bold"
+           HorizontalOptions="Center"
+           TextColor="Black"/>
+
+        <!-- Question -->
+        <Label x:Name="questionLabel"
+           Text="What is the capital of the Philippines?"
+           FontSize="20"
+           TextColor="Black"/>
+
+        <!-- Answer choices -->
+        <RadioButton GroupName="quiz"
+                 Content="Cebu"
+                 x:Name="option1"
+                 TextColor="Black"
+                 />
+        <RadioButton GroupName="quiz"
+                 Content="Manila"
+                 x:Name="option2"
+                 TextColor="Black"
+                 />
+        <RadioButton GroupName="quiz"
+                 Content="Davao"
+                 x:Name="option3"
+                 TextColor="Black"
+                 />
+        <RadioButton GroupName="quiz"
+                 Content="Baguio"
+                 x:Name="option4"
+                 TextColor="Black"
+                 />
+
+        <!-- Submit button -->
+        <Button Text="Submit Answer"
+            Clicked="OnSubmitClicked"
+            BackgroundColor="#007ACC"
+            TextColor="White"/>
+
+        <!-- Result -->
+        <Label x:Name="resultLabel"
+           Text=""
+           FontSize="18"
+           HorizontalOptions="Center"
+           TextColor="Black"/>
+    </VerticalStackLayout>
+</ContentPage>

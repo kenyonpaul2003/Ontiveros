@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Progress_Bar_Demo"
+             Title="Progress_Bar_Demo">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Progress Bar Example"
+           FontSize="20"
+           HorizontalOptions="Center" />
+
+        <!-- Progress bar -->
+        <ProgressBar x:Name="demoProgressBar"
+                 Progress="0"
+                 HeightRequest="15"
+                 HorizontalOptions="FillAndExpand" />
+
+        <!-- Label showing percentage -->
+        <Label x:Name="progressLabel"
+           Text="0%"
+           FontSize="16"
+           HorizontalOptions="Center" />
+
+        <!-- Button to start -->
+        <Button Text="Start Progress"
+            Clicked="OnStartProgressClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

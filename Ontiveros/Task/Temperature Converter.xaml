@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Temperature_Converter"
+             Title="Temperature_Converter">
+    <VerticalStackLayout Spacing="15">
+
+        <Label Text="Temperature Converter"
+           FontSize="28"
+           FontAttributes="Bold"
+           HorizontalOptions="Center" />
+
+        <Entry x:Name="tempEntry"
+           Placeholder="Enter temperature"
+           Keyboard="Numeric" />
+
+        <Label Text="From:" FontSize="16" />
+        <Picker x:Name="fromPicker">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Celsius</x:String>
+                    <x:String>Fahrenheit</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Label Text="To:" FontSize="16" />
+        <Picker x:Name="toPicker">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Celsius</x:String>
+                    <x:String>Fahrenheit</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Button Text="Convert"
+            Clicked="OnConvertClicked"
+            BackgroundColor="#007ACC"
+            TextColor="White" />
+
+        <Label x:Name="resultLabel"
+           FontSize="18"
+           HorizontalOptions="Center"
+           TextColor="Black" />
+
+    </VerticalStackLayout>
+</ContentPage>

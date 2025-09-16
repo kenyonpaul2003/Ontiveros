@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Date_Picker_Form"
+             Title="Date_Picker_Form">
+
+    <VerticalStackLayout Spacing="15">
+
+        <Label Text="Select a Date"
+               FontSize="20"
+               HorizontalOptions="Center" />
+
+        <!-- Date Picker -->
+        <DatePicker x:Name="datePicker"
+                    Format="MMMM dd, yyyy"
+                    MinimumDate="2000-01-01"
+                    MaximumDate="2100-12-31" />
+
+        <!-- Confirm Button -->
+        <Button Text="Confirm Date"
+                Clicked="OnConfirmDateClicked" />
+
+        <!-- Result Label -->
+        <Label x:Name="resultLabel"
+               FontSize="18"
+               HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

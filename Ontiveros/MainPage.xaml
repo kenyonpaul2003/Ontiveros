@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.MainPage">
+
+    <ScrollView>
+        <ScrollView>
+            <VerticalStackLayout Spacing="10" Padding="20">
+                <Button Text="1. Simple Login Form" Clicked="OnLoginFormClicked"/>
+                <Button Text="2. Registration Form" Clicked="OnRegistrationFormClicked"/>
+                <Button Text="3. Basic Calculator" Clicked="OnCalculatorClicked"/>
+                <Button Text="4. Temperature Converter" Clicked="OnTempConverterClicked"/>
+                <Button Text="5. Contact Form" Clicked="OnContactFormClicked"/>
+                <Button Text="6. To-Do List Form" Clicked="OnTodoListClicked"/>
+                <Button Text="7. Simple Quiz Form" Clicked="OnQuizClicked"/>
+                <Button Text="8. BMI Calculator" Clicked="OnBMICalculatorClicked"/>
+                <Button Text="9. Feedback Form" Clicked="OnFeedbackClicked"/>
+                <Button Text="10. Email Validator" Clicked="OnEmailValidatorClicked"/>
+                <Button Text="11. Password Strength Checker" Clicked="OnPasswordStrengthClicked"/>
+                <Button Text="12. Date Picker Form" Clicked="OnDatePickerClicked"/>
+                <Button Text="13. Dropdown Selection" Clicked="OnDropdownClicked"/>
+                <Button Text="14. Currency Converter" Clicked="OnCurrencyConverterClicked"/>
+                <Button Text="15. Simple Chat Interface" Clicked="OnChatClicked"/>
+                <Button Text="16. Timer Form" Clicked="OnTimerClicked"/>
+                <Button Text="17. Image Selector" Clicked="OnImageSelectorClicked"/>
+                <Button Text="18. Checkbox Form" Clicked="OnCheckboxFormClicked"/>
+                <Button Text="19. Progress Bar Demo" Clicked="OnProgressBarClicked"/>
+                <Button Text="20. Simple Voting Form" Clicked="OnVotingClicked"/>
+                <Button Text="21. Currency Input Masking" Clicked="OnCurrencyMaskingClicked"/>
+            </VerticalStackLayout>
+        </ScrollView>
+    </ScrollView>
+
+</ContentPage>

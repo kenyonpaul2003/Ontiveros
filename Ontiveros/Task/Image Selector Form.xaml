@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Image_Selector_Form"
+             Title="Image_Selector_Form">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Select an Image"
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        <!-- Button to pick image -->
+        <Button Text="Choose Image"
+             Clicked="OnPickImageClicked" />
+
+        <!-- Image Preview -->
+        <Image x:Name="selectedImage"
+            HeightRequest="200"
+            Aspect="AspectFit" />
+
+        <!-- Result -->
+        <Label x:Name="resultLabel"
+            FontSize="16"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

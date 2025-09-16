@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Checkbox_Form"
+             Title="Checkbox_Form">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Choose your favorite hobbies:"
+       FontSize="20"
+       HorizontalOptions="Center" />
+
+        <!-- Checkbox with text -->
+        <HorizontalStackLayout>
+            <CheckBox x:Name="readingCheck" />
+            <Label Text="Reading" VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <CheckBox x:Name="sportsCheck" />
+            <Label Text="Sports" VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <CheckBox x:Name="musicCheck" />
+            <Label Text="Music" VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+        <!-- Submit Button -->
+        <Button Text="Submit"
+        Clicked="OnSubmitClicked" />
+
+        <!-- Result -->
+        <Label x:Name="resultLabel"
+       FontSize="18"
+       HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

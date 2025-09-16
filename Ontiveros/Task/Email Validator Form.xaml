@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ontiveros.Task.Email_Validator_Form"
+             Title="Email_Validator_Form">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Enter your Email:"
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        <!-- Email Entry -->
+        <Entry x:Name="emailEntry"
+            Placeholder="example@email.com"
+            Keyboard="Email" />
+
+        <!-- Validate Button -->
+        <Button Text="Validate Email"
+             Clicked="OnValidateClicked" />
+
+        <!-- Result Label -->
+        <Label x:Name="resultLabel"
+            FontSize="18"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>
