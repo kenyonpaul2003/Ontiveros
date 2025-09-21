@@ -33,17 +33,27 @@ public partial class To_Do_List_Form : ContentPage
     }
   }
 
-  private void OnDeleteTaskClicked(object sender, EventArgs e)
+  private async void OnDeleteTaskClicked(object sender, EventArgs e)
   {
     var button = sender as Button;
     var task = button?.CommandParameter as TaskItem;
+
     if (task != null)
     {
-      Tasks.Remove(task);
+      bool confirm = await DisplayAlert(
+          "Delete Task",
+          $"Are you sure you want to delete?",
+          "Yes",
+          "No"
+      );
+
+      if (confirm)
+      {
+        Tasks.Remove(task);
+      }
     }
   }
-
-    public class TaskItem : BindableObject
+  public class TaskItem : BindableObject
     {
       private bool isCompleted;
 

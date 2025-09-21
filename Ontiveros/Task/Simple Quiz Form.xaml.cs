@@ -17,19 +17,19 @@ public partial class Simple_Quiz_Form : ContentPage
 
     if (string.IsNullOrEmpty(selectedAnswer))
     {
-      resultLabel.Text = "⚠️ Please select an answer.";
+      resultLabel.Text = "Please select an answer.";
       resultLabel.TextColor = Colors.OrangeRed;
       return;
     }
 
     if (selectedAnswer == "Manila")
     {
-      resultLabel.Text = "✅ Correct! Manila is the capital.";
+      resultLabel.Text = "Correct! Manila is the capital.";
       resultLabel.TextColor = Colors.Green;
     }
     else
     {
-      resultLabel.Text = "❌ Wrong! The correct answer is Manila.";
+      resultLabel.Text = "Wrong! The correct answer is Manila.";
       resultLabel.TextColor = Colors.Red;
     }
   }

@@ -4,43 +4,21 @@ namespace Ontiveros.Task;
 
 public partial class Simple_Chat_Interface : ContentPage
 {
-  public ObservableCollection<ChatMessage> Messages { get; set; }
-
+  private ObservableCollection<string> messages = new ObservableCollection<string>();
   public Simple_Chat_Interface()
   {
     InitializeComponent();
-    Messages = new ObservableCollection<ChatMessage>();
-    BindingContext = this;
+    MessagesList.ItemsSource = messages;
   }
-
   private void OnSendClicked(object sender, EventArgs e)
   {
-    var text = messageEntry.Text?.Trim();
-    if (!string.IsNullOrEmpty(text))
+    string message = MessageEntry.Text?.Trim() ?? "";
+
+    if (!string.IsNullOrEmpty(message))
     {
-      Messages.Add(new ChatMessage
-      {
-        Text = text,
-        BubbleColor = Colors.SteelBlue,
-        Alignment = LayoutOptions.End
-      });
-
-      messageEntry.Text = string.Empty;
-
-      // Example bot reply
-      Messages.Add(new ChatMessage
-      {
-        Text = "You said: " + text,
-        BubbleColor = Colors.Gray,
-        Alignment = LayoutOptions.Start
-      });
+      messages.Add(message); 
+      MessageEntry.Text = ""; 
+      MessagesList.ScrollTo(messages[messages.Count - 1], ScrollToPosition.End, true); 
     }
   }
-
-    public class ChatMessage
-    {
-      public string Text { get; set; }
-      public Color BubbleColor { get; set; }
-      public LayoutOptions Alignment { get; set; }
-    }
 }

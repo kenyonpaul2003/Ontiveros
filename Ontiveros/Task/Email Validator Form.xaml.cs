@@ -19,18 +19,17 @@ public partial class Email_Validator_Form : ContentPage
       return;
     }
 
-    // Simple Email Regex
     string pattern = @"^[^@\s]+@[^@\s]+\.[^@\s]+$";
     bool isValid = Regex.IsMatch(email, pattern, RegexOptions.IgnoreCase);
 
     if (isValid)
     {
-      resultLabel.Text = "✅ Valid Email Address!";
+      resultLabel.Text = "Valid Email Address!";
       resultLabel.TextColor = Colors.Green;
     }
     else
     {
-      resultLabel.Text = "❌ Invalid Email Address!";
+      resultLabel.Text = "Invalid Email Address!";
       resultLabel.TextColor = Colors.Red;
     }
   }

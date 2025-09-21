@@ -9,7 +9,6 @@
        FontSize="20"
        HorizontalOptions="Center" />
 
-        <!-- Checkbox with text -->
         <HorizontalStackLayout>
             <CheckBox x:Name="readingCheck" />
             <Label Text="Reading" VerticalOptions="Center" />
@@ -25,14 +24,14 @@
             <Label Text="Music" VerticalOptions="Center" />
         </HorizontalStackLayout>
 
-        <!-- Submit Button -->
         <Button Text="Submit"
         Clicked="OnSubmitClicked" />
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
        FontSize="18"
-       HorizontalOptions="Center" />
+       HorizontalOptions="Center" 
+               TextColor="Green"
+               />
 
     </VerticalStackLayout>
 </ContentPage>

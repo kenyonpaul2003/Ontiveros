@@ -4,15 +4,26 @@ public partial class BMI_Calculator : ContentPage
 {
 	public BMI_Calculator()
 	{
-		InitializeComponent();
+    InitializeComponent();
 	}
   private void OnCalculateBMIClicked(object sender, EventArgs e)
   {
-    if (double.TryParse(weightEntry.Text, out double weight) &&
-        double.TryParse(heightEntry.Text, out double height) &&
+    string weightText = weightEntry.Text?.Trim() ?? "";
+    string heightText = heightEntry.Text?.Trim() ?? "";
+
+    if (string.IsNullOrEmpty(weightText) || string.IsNullOrEmpty(heightText))
+    {
+      resultLabel.Text = "Please enter both weight and height!";
+      resultLabel.TextColor = Colors.Red;
+      return;
+    }
+
+    if (double.TryParse(weightText, out double weight) &&
+        double.TryParse(heightText, out double height) &&
         height > 0)
     {
-      double bmi = weight / (height * height);
+      double heightInMeters = height / 100.0; // convert cm to meters
+      double bmi = weight / (heightInMeters * heightInMeters);
       string category;
 
       if (bmi < 18.5)
@@ -25,10 +36,13 @@ public partial class BMI_Calculator : ContentPage
         category = "Obese";
 
       resultLabel.Text = $"Your BMI is {bmi:F2} ({category})";
+      resultLabel.TextColor = Colors.Green;
     }
     else
     {
-      resultLabel.Text = "Please enter valid numbers!";
+      resultLabel.Text = "Please enter valid numeric values!";
+      resultLabel.TextColor = Colors.Red;
     }
   }
+
 }

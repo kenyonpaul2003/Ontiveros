@@ -9,19 +9,16 @@
            FontSize="20"
            HorizontalOptions="Center" />
 
-        <!-- Progress bar -->
         <ProgressBar x:Name="demoProgressBar"
                  Progress="0"
                  HeightRequest="15"
                  HorizontalOptions="FillAndExpand" />
 
-        <!-- Label showing percentage -->
         <Label x:Name="progressLabel"
            Text="0%"
            FontSize="16"
            HorizontalOptions="Center" />
 
-        <!-- Button to start -->
         <Button Text="Start Progress"
             Clicked="OnStartProgressClicked" />
 

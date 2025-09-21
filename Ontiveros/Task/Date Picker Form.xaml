@@ -10,17 +10,14 @@
                FontSize="20"
                HorizontalOptions="Center" />
 
-        <!-- Date Picker -->
         <DatePicker x:Name="datePicker"
                     Format="MMMM dd, yyyy"
                     MinimumDate="2000-01-01"
                     MaximumDate="2100-12-31" />
 
-        <!-- Confirm Button -->
         <Button Text="Confirm Date"
                 Clicked="OnConfirmDateClicked" />
 
-        <!-- Result Label -->
         <Label x:Name="resultLabel"
                FontSize="18"
                HorizontalOptions="Center" />

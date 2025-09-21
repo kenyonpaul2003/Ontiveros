@@ -16,13 +16,13 @@ public partial class Currency_Converter : ContentPage
       switch (selected)
       {
         case "USD to PHP":
-          result = amount * 56.0; // Example rate
+          result = amount * 56.0; 
           break;
         case "EUR to PHP":
-          result = amount * 60.0; // Example rate
+          result = amount * 60.0; 
           break;
         case "JPY to PHP":
-          result = amount * 0.38; // Example rate
+          result = amount * 0.38;
           break;
       }
 

@@ -36,7 +36,6 @@
         TextColor="White"
         />
 
-        <!-- Feedback message -->
         <Label x:Name="resultLabel"
            FontSize="16"
            HorizontalOptions="Center"

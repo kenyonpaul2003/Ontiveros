@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Ontiveros.Task.Temperature_Converter"
              Title="Temperature_Converter">
-    <VerticalStackLayout Spacing="15">
+    <VerticalStackLayout Spacing="15" Padding="15">
 
         <Label Text="Temperature Converter"
            FontSize="28"
@@ -36,9 +36,7 @@
 
         <Button Text="Convert"
             Clicked="OnConvertClicked"
-            BackgroundColor="#007ACC"
-            TextColor="White" />
-
+            />
         <Label x:Name="resultLabel"
            FontSize="18"
            HorizontalOptions="Center"

@@ -9,16 +9,13 @@
             FontSize="20"
             HorizontalOptions="Center" />
 
-        <!-- Button to pick image -->
         <Button Text="Choose Image"
              Clicked="OnPickImageClicked" />
 
-        <!-- Image Preview -->
         <Image x:Name="selectedImage"
             HeightRequest="200"
             Aspect="AspectFit" />
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
             FontSize="16"
             HorizontalOptions="Center" />

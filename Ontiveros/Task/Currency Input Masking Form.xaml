@@ -9,13 +9,11 @@
             FontSize="20"
             HorizontalOptions="Center" />
 
-        <!-- Currency Entry -->
         <Entry x:Name="currencyEntry"
             Placeholder="0.00"
             Keyboard="Numeric"
             TextChanged="OnCurrencyTextChanged" />
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
             FontSize="18"
             TextColor="Green"

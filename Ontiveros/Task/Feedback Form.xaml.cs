@@ -1,5 +1,5 @@
-﻿namespace Ontiveros.Task;
-
+﻿using System.Text.RegularExpressions;
+namespace Ontiveros.Task;
 public partial class Feedback_Form : ContentPage
 {
 	public Feedback_Form()
@@ -8,26 +8,47 @@ public partial class Feedback_Form : ContentPage
 	}
   private void OnSubmitClicked(object sender, EventArgs e)
   {
-    string name = nameEntry.Text;
-    string email = emailEntry.Text;
-    string feedback = feedbackEditor.Text;
+    string name = nameEntry.Text?.Trim() ?? "";
+    string email = emailEntry.Text?.Trim() ?? "";
+    string feedback = feedbackEditor.Text?.Trim() ?? "";
 
-    if (string.IsNullOrWhiteSpace(name) ||
-        string.IsNullOrWhiteSpace(email) ||
-        string.IsNullOrWhiteSpace(feedback))
+    if (string.IsNullOrEmpty(name) ||
+        string.IsNullOrEmpty(email) ||
+        string.IsNullOrEmpty(feedback))
     {
-      resultLabel.Text = "⚠️ Please fill in all fields.";
+      resultLabel.Text = "Please fill in all fields.";
       resultLabel.TextColor = Colors.Red;
+      return;
     }
-    else
-    {
-      resultLabel.Text = $"✅ Thank you, {name}! Your feedback has been submitted.";
-      resultLabel.TextColor = Colors.Green;
 
-      // Clear inputs after submit
-      nameEntry.Text = "";
-      emailEntry.Text = "";
-      feedbackEditor.Text = "";
+    if (!IsValidEmail(email))
+    {
+      resultLabel.Text = "Please enter a valid email address.";
+      resultLabel.TextColor = Colors.Red;
+      return;
+    }
+
+    resultLabel.Text = $"Thank you, {name}! Your feedback has been submitted.";
+    resultLabel.TextColor = Colors.Green;
+
+    nameEntry.Text = "";
+    emailEntry.Text = "";
+    feedbackEditor.Text = "";
+  }
+  private bool IsValidEmail(string email)
+  {
+    if (string.IsNullOrWhiteSpace(email))
+      return false;
+
+    try
+    {
+      return Regex.IsMatch(email,
+          @"^[^@\s]+@[^@\s]+\.[^@\s]+$",
+          RegexOptions.IgnoreCase);
+    }
+    catch
+    {
+      return false;
     }
   }
 }

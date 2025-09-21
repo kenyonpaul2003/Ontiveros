@@ -3,45 +3,33 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Ontiveros.Task.Simple_Chat_Interface"
              Title="Simple_Chat_Interface">
-    <Grid RowDefinitions="*,Auto" Padding="10">
+    <VerticalStackLayout Padding="20" Spacing="15">
 
-        <!-- Chat messages -->
-        <CollectionView x:Name="chatCollection"
-                    Grid.Row="0"
-                    ItemsSource="{Binding Messages}"
-                    Margin="0,0,0,10">
+        <Label Text="Simple Chat"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
 
-            <CollectionView.ItemTemplate>
+        <ListView x:Name="MessagesList"
+                  HeightRequest="400"
+                  SeparatorVisibility="None">
+            <ListView.ItemTemplate>
                 <DataTemplate>
-                    <Frame Padding="10"
-                       CornerRadius="12"
-                       Margin="5"
-                       BackgroundColor="{Binding BubbleColor}"
-                       HorizontalOptions="{Binding Alignment}">
-                        <Label Text="{Binding Text}"
-                           TextColor="Black"
-                           FontSize="16"/>
-                    </Frame>
+                    <TextCell Text="{Binding}" />
                 </DataTemplate>
-            </CollectionView.ItemTemplate>
-        </CollectionView>
+            </ListView.ItemTemplate>
+        </ListView>
 
-        <!-- Input row -->
-        <Grid Grid.Row="1" ColumnDefinitions="*,Auto" Padding="5">
-            <Entry x:Name="messageEntry"
-               Placeholder="Type a message..."
-               FontSize="16"
-               BackgroundColor="Black"
-               HeightRequest="45"/>
+        <Grid ColumnDefinitions="4*,1*" ColumnSpacing="10">
+            <Entry x:Name="MessageEntry"
+                   Placeholder="Type a message..."
+                   FontSize="18"
+                   Grid.Column="0" />
 
             <Button Text="Send"
-                Grid.Column="1"
-                Clicked="OnSendClicked"
-                BackgroundColor="Black"
-                TextColor="White"
-                CornerRadius="8"
-                HeightRequest="45"/>
+                    Clicked="OnSendClicked"
+                    Grid.Column="1" />
         </Grid>
 
-    </Grid>
+    </VerticalStackLayout>
 </ContentPage>

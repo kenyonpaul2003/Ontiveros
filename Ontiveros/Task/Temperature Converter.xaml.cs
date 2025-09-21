@@ -10,14 +10,14 @@ public partial class Temperature_Converter : ContentPage
   {
     if (!double.TryParse(tempEntry.Text, out double temp))
     {
-      resultLabel.Text = "⚠️ Enter a valid number.";
+      resultLabel.Text = "Enter a valid number.";
       resultLabel.TextColor = Colors.OrangeRed;
       return;
     }
 
     if (fromPicker.SelectedIndex == -1 || toPicker.SelectedIndex == -1)
     {
-      resultLabel.Text = "⚠️ Select both units.";
+      resultLabel.Text = "Select both units.";
       resultLabel.TextColor = Colors.OrangeRed;
       return;
     }

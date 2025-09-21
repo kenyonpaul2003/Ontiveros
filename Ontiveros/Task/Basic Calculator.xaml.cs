@@ -13,11 +13,10 @@ public partial class Basic_Calculator : ContentPage
 
     if (!isNum1Valid || !isNum2Valid)
     {
-      resultLabel.Text = "⚠️ Please enter valid numbers!";
+      resultLabel.Text = "Please enter valid numbers!";
       resultLabel.TextColor = Colors.OrangeRed;
       return false;
     }
-
     return true;
   }
 
@@ -27,7 +26,8 @@ public partial class Basic_Calculator : ContentPage
     {
       double result = num1 + num2;
       resultLabel.Text = $"Result: {result}";
-      resultLabel.TextColor = Colors.DarkBlue;
+      resultLabel.TextColor = Colors.Green;
+
     }
   }
 
@@ -37,7 +37,8 @@ public partial class Basic_Calculator : ContentPage
     {
       double result = num1 - num2;
       resultLabel.Text = $"Result: {result}";
-      resultLabel.TextColor = Colors.DarkBlue;
+      resultLabel.TextColor = Colors.Green;
+
     }
   }
 
@@ -47,7 +48,8 @@ public partial class Basic_Calculator : ContentPage
     {
       double result = num1 * num2;
       resultLabel.Text = $"Result: {result}";
-      resultLabel.TextColor = Colors.DarkBlue;
+      resultLabel.TextColor = Colors.Green;
+
     }
   }
 
@@ -57,14 +59,15 @@ public partial class Basic_Calculator : ContentPage
     {
       if (num2 == 0)
       {
-        resultLabel.Text = "❌ Cannot divide by zero!";
+        resultLabel.Text = "Cannot divide by zero!";
         resultLabel.TextColor = Colors.Red;
         return;
       }
 
       double result = num1 / num2;
       resultLabel.Text = $"Result: {result}";
-      resultLabel.TextColor = Colors.DarkBlue;
+      resultLabel.TextColor = Colors.Green;
+
     }
   }
 }

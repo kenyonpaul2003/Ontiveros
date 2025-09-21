@@ -2,7 +2,6 @@
 
 public partial class Simple_Voting_Form : ContentPage
 {
-  // Vote counters
   private int csharpVotes = 0;
   private int javaVotes = 0;
   private int pythonVotes = 0;
@@ -27,12 +26,12 @@ public partial class Simple_Voting_Form : ContentPage
     }
 
     resultLabel.Text =
-        $"📊 Results:\n" +
+        $"Results:\n" +
         $"C#: {csharpVotes}\n" +
         $"Java: {javaVotes}\n" +
         $"Python: {pythonVotes}\n" +
         $"JavaScript: {jsVotes}";
 
-    resultLabel.TextColor = Colors.Black;
+    resultLabel.TextColor = Colors.Green;
   }
 }

@@ -3,34 +3,24 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Ontiveros.Task.Timer_Form"
              Title="Timer_Form">
-    <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+    <VerticalStackLayout Padding="20" Spacing="15">
 
-        <Label Text="Simple Timer"
-           FontSize="28"
-           FontAttributes="Bold"
-           HorizontalOptions="Center" 
-         TextColor="White"
-               />
-               
-        
+        <Label Text="Countdown Timer"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
 
-        <Entry x:Name="secondsEntry"
-           Placeholder="Enter seconds"
-            TextColor="White"
-           Keyboard="Numeric"
-           WidthRequest="200" />
+        <Entry x:Name="SecondsEntry"
+               Placeholder="Enter seconds"
+               Keyboard="Numeric"
+               FontSize="18" />
 
         <Button Text="Start Timer"
-            Clicked="OnStartTimerClicked"
-            BackgroundColor="#007ACC"
-            TextColor="White" />
+                Clicked="OnStartTimerClicked" />
 
-        <Label x:Name="timerLabel"
-           Text="00:00"
-           FontSize="36"
-            TextColor="White"
-           FontAttributes="Bold"
-           HorizontalOptions="Center" />
-
+        <Label x:Name="TimerLabel"
+               Text="Time remaining: 0s"
+               FontSize="18"
+               HorizontalOptions="Center" />
     </VerticalStackLayout>
 </ContentPage>

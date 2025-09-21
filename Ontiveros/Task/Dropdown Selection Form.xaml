@@ -9,7 +9,6 @@
             FontSize="20"
             HorizontalOptions="Center" />
 
-        <!-- Dropdown (Picker) -->
         <Picker x:Name="fruitPicker"
              Title="Choose a fruit">
             <Picker.Items>
@@ -21,11 +20,9 @@
             </Picker.Items>
         </Picker>
 
-        <!-- Confirm Button -->
         <Button Text="Confirm Selection"
              Clicked="OnConfirmClicked" />
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
             FontSize="18"
             HorizontalOptions="Center" />

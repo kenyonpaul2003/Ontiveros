@@ -14,7 +14,6 @@ public partial class Registration_Form : ContentPage
     string password = passwordEntry.Text;
     string confirmPassword = confirmPasswordEntry.Text;
 
-    // Basic validation
     if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(email) ||
         string.IsNullOrEmpty(password) || string.IsNullOrEmpty(confirmPassword))
     {
@@ -23,7 +22,6 @@ public partial class Registration_Form : ContentPage
       return;
     }
 
-    // Email validation
     if (!Regex.IsMatch(email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
     {
       resultLabel.Text = "Invalid email format!";
@@ -31,7 +29,6 @@ public partial class Registration_Form : ContentPage
       return;
     }
 
-    // Password match
     if (password != confirmPassword)
     {
       resultLabel.Text = "Passwords do not match!";
@@ -39,8 +36,7 @@ public partial class Registration_Form : ContentPage
       return;
     }
 
-    // Success
-    resultLabel.Text = "✅ Registration Successful!";
+    resultLabel.Text = "Registration Successful!";
     resultLabel.TextColor = Colors.LimeGreen;
   }
 }

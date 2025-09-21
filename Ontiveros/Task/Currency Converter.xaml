@@ -9,12 +9,10 @@
            FontSize="24"
            HorizontalOptions="Center" />
 
-        <!-- Amount Input -->
         <Entry x:Name="amountEntry"
            Placeholder="Enter amount"
            Keyboard="Numeric" />
 
-        <!-- Currency Picker -->
         <Picker x:Name="currencyPicker"
             Title="Select Currency">
             <Picker.Items>
@@ -24,11 +22,9 @@
             </Picker.Items>
         </Picker>
 
-        <!-- Convert Button -->
         <Button Text="Convert"
             Clicked="OnConvertClicked" />
 
-        <!-- Result Label -->
         <Label x:Name="resultLabel"
            FontSize="18"
            HorizontalOptions="Center" />

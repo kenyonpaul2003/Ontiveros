@@ -12,7 +12,6 @@ public partial class Password_Strength_Checker : ContentPage
     string password = e.NewTextValue ?? string.Empty;
     int score = CalculateStrength(password);
 
-    // Update UI
     switch (score)
     {
       case 0:
@@ -44,10 +43,10 @@ public partial class Password_Strength_Checker : ContentPage
   {
     int score = 0;
 
-    if (password.Length >= 6) score++;                    // Length
-    if (password.Any(char.IsUpper)) score++;              // Uppercase
-    if (password.Any(char.IsDigit)) score++;              // Numbers
-    if (password.Any(ch => !char.IsLetterOrDigit(ch))) score++; // Special char
+    if (password.Length >= 6) score++;                   
+    if (password.Any(char.IsUpper)) score++;             
+    if (password.Any(char.IsDigit)) score++;             
+    if (password.Any(ch => !char.IsLetterOrDigit(ch))) score++; 
 
     return score;
   }

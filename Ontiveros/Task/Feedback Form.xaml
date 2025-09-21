@@ -10,26 +10,21 @@
                 FontSize="24"
                 HorizontalOptions="Center" />
 
-            <!-- Name -->
             <Entry x:Name="nameEntry"
                 Placeholder="Your Name" />
 
-            <!-- Email -->
             <Entry x:Name="emailEntry"
                 Placeholder="Your Email"
                 Keyboard="Email" />
 
-            <!-- Feedback -->
             <Editor x:Name="feedbackEditor"
                  Placeholder="Write your feedback here..."
                  AutoSize="TextChanges"
                  HeightRequest="120" />
 
-            <!-- Submit Button -->
             <Button Text="Submit Feedback"
                  Clicked="OnSubmitClicked" />
 
-            <!-- Result -->
             <Label x:Name="resultLabel"
                 FontSize="18"
                 TextColor="Green"

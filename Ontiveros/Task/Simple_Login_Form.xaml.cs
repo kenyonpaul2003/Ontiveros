@@ -18,7 +18,6 @@ public partial class Simple_Login_Form : ContentPage
       return;
     }
 
-    // Dummy credentials
     if (user == "admin" && pass == "1234")
     {
       resultLabel.Text = "Login Successful!";

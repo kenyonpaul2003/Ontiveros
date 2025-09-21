@@ -9,43 +9,39 @@
            FontSize="28"
            FontAttributes="Bold"
            HorizontalOptions="Center"
-           TextColor="Black"/>
+           TextColor="White"/>
 
-        <!-- Question -->
         <Label x:Name="questionLabel"
            Text="What is the capital of the Philippines?"
            FontSize="20"
-           TextColor="Black"/>
+           TextColor="White"/>
 
-        <!-- Answer choices -->
         <RadioButton GroupName="quiz"
                  Content="Cebu"
                  x:Name="option1"
-                 TextColor="Black"
+                 TextColor="White"
                  />
         <RadioButton GroupName="quiz"
                  Content="Manila"
                  x:Name="option2"
-                 TextColor="Black"
+                 TextColor="White"
                  />
         <RadioButton GroupName="quiz"
                  Content="Davao"
                  x:Name="option3"
-                 TextColor="Black"
+                 TextColor="White"
                  />
         <RadioButton GroupName="quiz"
                  Content="Baguio"
                  x:Name="option4"
-                 TextColor="Black"
+                 TextColor="White"
                  />
 
-        <!-- Submit button -->
         <Button Text="Submit Answer"
             Clicked="OnSubmitClicked"
             BackgroundColor="#007ACC"
             TextColor="White"/>
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
            Text=""
            FontSize="18"

@@ -10,7 +10,6 @@
             HorizontalOptions="Center"
             FontAttributes="Bold"/>
 
-        <!-- Inputs -->
         <Entry x:Name="firstNumberEntry"
             Placeholder="Enter first number"
             Keyboard="Numeric"/>
@@ -18,7 +17,6 @@
             Placeholder="Enter second number"
             Keyboard="Numeric"/>
 
-        <!-- Buttons Row -->
         <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="10">
             <Button Text="+" Clicked="OnAddClicked" Grid.Column="0"/>
             <Button Text="-" Clicked="OnSubtractClicked" Grid.Column="1"/>
@@ -26,11 +24,10 @@
             <Button Text="÷" Clicked="OnDivideClicked" Grid.Column="3"/>
         </Grid>
 
-        <!-- Result -->
         <Label x:Name="resultLabel"
             Text="Result will appear here"
             FontSize="20"
             HorizontalOptions="Center"
-            TextColor="DarkBlue"/>
+            TextColor="Green"/>
     </VerticalStackLayout>
 </ContentPage>

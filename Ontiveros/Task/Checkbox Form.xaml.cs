@@ -8,18 +8,25 @@ public partial class Checkbox_Form : ContentPage
 	}
   private void OnSubmitClicked(object sender, EventArgs e)
   {
-    string result = "You selected: ";
+    var selectedHobbies = new List<string>();
 
     if (readingCheck.IsChecked)
-      result += "Reading ";
+      selectedHobbies.Add("Reading");
     if (sportsCheck.IsChecked)
-      result += "Sports ";
+      selectedHobbies.Add("Sports");
     if (musicCheck.IsChecked)
-      result += "Music ";
+      selectedHobbies.Add("Music");
 
-    if (result == "You selected: ")
+    if (selectedHobbies.Count == 0)
+    {
       resultLabel.Text = "No hobbies selected.";
+      resultLabel.TextColor = Colors.Red;
+    }
     else
-      resultLabel.Text = result;
+    {
+      resultLabel.Text = "You selected: " + string.Join(", ", selectedHobbies);
+      resultLabel.TextColor = Colors.Green;
+    }
   }
+
 }
